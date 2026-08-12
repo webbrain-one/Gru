@@ -1,3 +1,5 @@
+
+
 # Gru
 
 Gru is a [glTF](https://github.com/KhronosGroup/glTF) runtime importer for Unity3D. 
@@ -8,7 +10,7 @@ This means that Gru does not support model exporting, nor is there a guarantee t
 Include the repo as a submodule or just download the repo as a zip and place in your Unity project. Gru requires [Json.NET](https://github.com/JamesNK/Newtonsoft.Json) to be installed in your project. You can download the Json.NET nuget package, open it as an archive, then copy netstandard2.0 version dlls to Assets/Plugins/ folder in your Unity project.
 
 ### Usage
-`var modelObject = await GLTFImporter.ImportAsync(modelFilePath, new FileStreamLoader(modelDirectoryPath));`
+`var modelObject = await GLTFImporter.ImportAsync(modelFilePath, new FileBufferLoader(modelDirectoryPath));`
 
 The second parameter to load is an interface that can open a stream to read buffer data.
 
